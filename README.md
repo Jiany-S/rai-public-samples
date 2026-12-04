@@ -2,6 +2,8 @@
 
 These are original, intentionally flawed manuscripts for testing RAi installation and citation review. They are not research results or evidence that RAi outperforms another reviewer.
 
+[Connect RAi to ChatGPT](GETTING_STARTED.md). The hosted staging trial does not require cloning the application repository.
+
 - `manuscript.zip`: a small LaTeX project containing only `main.tex` and `references.bib`.
 - `rai-installation-sample.pdf`: a one-page PDF for page-anchored recommendations.
 - The standalone TeX and bibliography match the ZIP contents.
