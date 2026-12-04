@@ -1,0 +1,5 @@
+*.pdf binary
+*.zip binary
+*.tex text eol=lf
+*.bib text eol=lf
+*.md text eol=lf
